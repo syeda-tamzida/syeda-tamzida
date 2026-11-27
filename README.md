@@ -76,7 +76,7 @@ I apply **machine learning, NLP and large language models** to transportation pl
 - **Machine learning:** PyTorch · scikit-learn · XGBoost · TensorFlow/Keras · SHAP · reinforcement learning (MPLight, IDQN)
 - **Computer vision:** OpenCV · Ultralytics YOLO
 - **Programming:** Python · R · Jupyter · Git/GitHub · LaTeX
-- **Transportation:** SUMO · VISSIM · SIDRA · ArcGIS Pro
+- **Transportation:** CARLA . SUMO · VISSIM · SIDRA · ArcGIS Pro
 
 ### 🎓 Education
 

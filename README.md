@@ -9,7 +9,8 @@ I apply **machine learning, NLP and large language models** to transportation pl
 
 ### 🔬 Current research: NLP & LLMs for transportation
 
-**LLM-Based Extraction of Transit Service Requests from Public Comments** · *Graduate Research Assistant, WPI · Fall 2026 – ongoing*
+**[Comment Compass](https://github.com/syeda-tamzida/comment-compass): LLM-Based Extraction of Transit Service Requests from Public Comments** · *Graduate Research Assistant, WPI · Fall 2026 – ongoing*
+- [Project page](https://syeda-tamzida.github.io/comment-compass/) · [Live dashboard](https://syeda-tamzida.github.io/comment-compass/dashboard/): 7,196 public comments turned into 10,228 typed, place-linked requests, validated against 98 hand-coded comments
 - Classifying public comments to transit agencies into a **hierarchical taxonomy**
 - **LLM-based information extraction**: pulling the request type and the **place it refers to** out of free-text comments (text classification, NER)
 - Comparing **fine-tuned local models** with **GPT-style API models**, evaluated against manually annotated data
@@ -52,6 +53,7 @@ I apply **machine learning, NLP and large language models** to transportation pl
 
 | Project | What it does | Area |
 |---|---|---|
+| [**Comment Compass**: LLM extraction of transit service requests](https://github.com/syeda-tamzida/comment-compass) | Turns 7,202 public comments from Pittsburgh's Bus Line Redesign into typed, place-linked requests (10 types, 60 subtypes) with stance and access needs; planner dashboard and service-loss maps | NLP · LLM extraction · GIS |
 | [**mixed-traffic-sumo**: Open Mixed-Traffic Benchmark for SUMO](https://github.com/syeda-tamzida/mixed-traffic-sumo) | pip-installable real-world mixed-traffic scenarios for RL signal control; first scenario: a Chattogram intersection with 9 vehicle classes (rickshaws, CNGs, human haulers). Works with sumo-rl / Gymnasium / PettingZoo | Open-source tool · SUMO · RL |
 | [Evidence-Grounded LLM Trading Agent](https://github.com/syeda-tamzida/evidence-grounded-llm-trading-agent) | LoRA-tuned Qwen 2.5 agent that checks SEC filings and news before each trade | LLM agents · fine-tuning |
 | [Open-World Transit Feedback from Reddit](https://github.com/syeda-tamzida/reddit-transit-feedback-nlp) | Finds what riders ask for, and where, in 41,907 Reddit comments from 12 cities; flags concerns outside a fixed category list for new-category discovery | NLP · LLM extraction |

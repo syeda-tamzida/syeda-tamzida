@@ -72,11 +72,6 @@ I apply **machine learning, NLP and large language models** to transportation pl
 - **PhD, Civil Engineering (Transportation)**, Worcester Polytechnic Institute, 2026 – present
 - **BS, Civil Engineering**, Chittagong University of Engineering and Technology (CUET), Bangladesh, 2020 – 2025
 
-### 🏆 Awards
-
-- Champion, ACI Intra-CUET Concrete Solutions Competition (2022); 11th internationally, ACI Concrete Solutions Competition (2022)
-- Third Place, National Concrete Idea Competition (2023)
-- Co-founder, [Two Min Civil Engineering](https://www.youtube.com/@2_MIN_CIVIL_ENGINEERING), a YouTube channel explaining civil engineering concepts
 
 ---
 

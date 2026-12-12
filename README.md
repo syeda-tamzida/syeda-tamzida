@@ -32,22 +32,7 @@ I apply **machine learning, NLP and large language models** to transportation pl
 
 ---
 
-### 📄 Publications
 
-**Journal articles**
-- **Akter, S. T.**, Lamun, S. S., Zisan, M. B., & Rahman, M. A. (2026). Concrete surface deterioration detection and classification using YOLO26n: An AI-driven approach. *Scientific Reports*. [[Paper]](https://doi.org/10.1038/s41598-026-68706-0) [[Code]](https://github.com/syeda-tamzida/concrete-defect-detection-yolo26)
-- Hassan, M., Kabir, M. E., **Akter, S. T.**, Shraban, S. S., Basaruddin, K. S., & Islam, M. A. (2025). Machine learning in travel mode choice studies: A systematic literature review of applications, methods, and challenges. *Results in Engineering*. [[Paper]](https://doi.org/10.1016/j.rineng.2025.108140)
-
-**Conference papers**
-- Sultana, S., Shafique, S., **Akter, S. T.**, Roy, C., Khan, A. M., & Zisan, M. B. (2026). Seismic Risk Assessment in Chattogram: An Explainable Machine Learning Approach. *IEEE iCONEECT 2026*. [[Code]](https://github.com/syeda-tamzida/seismic-risk-chattogram-xai)
-- **Akter, S. T.**, Lamun, S. S. I., Ahmed, E., Sarkar, S., Roy, C. (2026). Machine Learning Based CO2 Emission Prediction at an Urban Intersection under Heterogeneous Traffic Using SUMO Microsimulation. *IEEE QPAIN 2026*. [[Paper]](https://doi.org/10.1109/QPAIN69676.2026.11546352)
-- Hassan, M., **Akter, S. T.**, Lamun, S. S. I., Bhuiyan, T., Hassan, M. M. (2025). Explainable Machine Learning for Understanding Trip Mode Choice: Evidence from the 2022 U.S. National Household Travel Survey. *IEEE IICAIET 2025*. [[Paper]](https://doi.org/10.1109/IICAIET67254.2025.11265593) [[Code]](https://github.com/syeda-tamzida/Explainable-Machine-Learning-for-Understanding-Trip-Mode-Choice)
-- Lamun, S. S. I., **Akter, S. T.**, Tahsin, J., Sarkar, S. (2025). Explaining Household Access to Heavy Rail Services Using Interpretable Machine Learning: Evidence from the 2022 U.S. National Household Travel Survey. *IEEE SPICSCON 2025*. [[Paper]](https://doi.org/10.1109/SPICSCON69221.2025.11504226) [[Code]](https://github.com/syeda-tamzida/Explaining-Household-Access-to-Heavy-Rail-Services-Using-Interpretable-Machine-Learning)
-
-
-**Under review**
-- Non-Destructive Corrosion Assessment of Reinforced Concrete Using Machine Learning and Multimodal Surface Data. *Advances in Civil Engineering*. [[Preprint]](https://dx.doi.org/10.2139/ssrn.6002394) [[Code]](https://github.com/syeda-tamzida/Thesis-)
-- Traffic Signal Control Optimization for Heterogeneous Traffic Using Reinforcement Learning. *Journal of Traffic and Transportation Engineering*. [[Preprint]](https://drive.google.com/file/d/11IZLD1PHiMUmfwVvhPO8S80DtDUedo6k/view?usp=sharing) [[Code]](https://github.com/syeda-tamzida/Traffic-Signal-Control-Optimization-for-Heterogeneous-Traffic-Using-Reinforcement-Learning)
 
 ---
 

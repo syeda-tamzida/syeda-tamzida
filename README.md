@@ -21,14 +21,6 @@ I apply **machine learning, NLP and large language models** to transportation pl
 - **Per-platform calibration** cuts false "new need" alarms from up to 36% to 3–10%; fares and safety emerge as genuinely new categories
 - Goal: a domain-specific language model for bus transit agencies that works for comments from any city, not just one
 
-### ⭐ Featured project
-
-**[Evidence-Grounded LLM Trading Agent](https://github.com/syeda-tamzida/evidence-grounded-llm-trading-agent)**: an LLM agent that has to cite real, dated evidence for every decision it makes.
-- **Qwen2.5-1.5B-Instruct** fine-tuned with **LoRA (PEFT)**, trained on the tool-call turns as well as the final answers
-- **Tool calling / agent loop**: news, technical indicators and **SEC EDGAR filings**, each fact tagged with an evidence ID
-- **Citation verification** in code: claims that cite no evidence, or the wrong evidence, are rejected (a guard against hallucinated sources)
-- **Retrieval memory**: after each decision the agent writes a short reflection, and **BM25** brings the relevant ones back into later prompts
-- Point-in-time backtests with no look-ahead, an ablation study, and a week of live paper trading through the Alpaca API
 
 ---
 

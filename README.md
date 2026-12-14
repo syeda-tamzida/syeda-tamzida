@@ -67,12 +67,4 @@ I apply **machine learning, NLP and large language models** to transportation pl
 - **Programming:** Python · R · Jupyter · Git/GitHub · LaTeX
 - **Transportation:** CARLA . SUMO · VISSIM · SIDRA · ArcGIS Pro
 
-### 🎓 Education
-
-- **PhD, Civil Engineering (Transportation)**, Worcester Polytechnic Institute, 2026 – present
-- **BS, Civil Engineering**, Chittagong University of Engineering and Technology (CUET), Bangladesh, 2020 – 2025
-
-
----
-
 📫 Open to research collaborations in **NLP / LLMs for transportation and urban mobility**.

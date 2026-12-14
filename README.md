@@ -7,7 +7,7 @@ I apply **machine learning, NLP and large language models** to transportation pl
 
 ---
 
-### 🔬 Current research: NLP & LLMs for transportation
+### 🔬 Current research: NLP, LLMs & digital twins for transportation
 
 **[Comment Compass](https://github.com/syeda-tamzida/comment-compass): LLM-Based Extraction of Transit Service Requests from Public Comments** · *Graduate Research Assistant, WPI · Fall 2026 – ongoing*
 - [Project page](https://syeda-tamzida.github.io/comment-compass/) · [Live dashboard](https://syeda-tamzida.github.io/comment-compass/dashboard/): 7,196 public comments turned into 10,228 typed, place-linked requests, validated against 98 hand-coded comments
@@ -21,6 +21,11 @@ I apply **machine learning, NLP and large language models** to transportation pl
 - **Per-platform calibration** cuts false "new need" alarms from up to 36% to 3–10%; fares and safety emerge as genuinely new categories
 - Goal: a domain-specific language model for bus transit agencies that works for comments from any city, not just one
 
+**[From Dashcam Video to a 3D Digital Twin of a Pittsburgh Street](https://github.com/syeda-tamzida/dashcam-digital-twin)** · *Independent research · Dec 2026 – ongoing*
+- Rebuilt a real Pittsburgh street in 3D from **16 seconds of dashcam video** (one Argoverse 2 drive) on a laptop GPU, adapting **Vid2Sim** (CVPR 2025) from sidewalk to driving video
+- Pipeline: GroundingDINO + HQ-SAM + DEVA masks, monocular depth, **COLMAP + GLOMAP** camera poses with the real lens calibration, depth-supervised **Gaussian Splatting**
+- 319 / 319 frames registered (0.46 px reprojection error); 776K Gaussians trained in 46 min on an 8 GB GPU
+- Goal: an empty, realistic stage for replaying real trajectories and **simulated human drivers and CAVs**, to test how connected and automated vehicles should respond on real streets
 
 ---
 
@@ -33,6 +38,7 @@ I apply **machine learning, NLP and large language models** to transportation pl
 | Project | What it does | Area |
 |---|---|---|
 | [**Comment Compass**: LLM extraction of transit service requests](https://github.com/syeda-tamzida/comment-compass) | Turns 7,202 public comments from Pittsburgh's Bus Line Redesign into typed, place-linked requests (10 types, 60 subtypes) with stance and access needs; planner dashboard and service-loss maps | NLP · LLM extraction · GIS |
+| [**Dashcam Video to 3D Digital Twin**: Pittsburgh street](https://github.com/syeda-tamzida/dashcam-digital-twin) | Rebuilds a real Pittsburgh street in 3D from 16 s of Argoverse 2 dashcam video (Vid2Sim + Gaussian Splatting, 319/319 frames registered) as a stage for simulating drivers and CAVs | Digital twin · 3D reconstruction · CAVs |
 | [**mixed-traffic-sumo**: Open Mixed-Traffic Benchmark for SUMO](https://github.com/syeda-tamzida/mixed-traffic-sumo) | pip-installable real-world mixed-traffic scenarios for RL signal control; first scenario: a Chattogram intersection with 9 vehicle classes (rickshaws, CNGs, human haulers). Works with sumo-rl / Gymnasium / PettingZoo | Open-source tool · SUMO · RL |
 | [Evidence-Grounded LLM Trading Agent](https://github.com/syeda-tamzida/evidence-grounded-llm-trading-agent) | LoRA-tuned Qwen 2.5 agent that checks SEC filings and news before each trade | LLM agents · fine-tuning |
 | [**Same Need, New Words?** Semantic novelty vs domain shift in transit feedback](https://github.com/syeda-tamzida/reddit-transit-feedback-nlp) | Finds what riders ask for in 41,907 Reddit comments from 14 subreddits; fine-tuned RoBERTa and Qwen2.5 + LoRA, per-platform novelty calibration, and discovery of missing categories (fares, safety) | NLP · fine-tuning · LoRA · novelty detection |

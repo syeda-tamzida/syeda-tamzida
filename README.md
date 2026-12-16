@@ -7,27 +7,22 @@ I apply **machine learning, NLP and large language models** to transportation pl
 
 ---
 
-### 🔬 Current research: NLP, LLMs & digital twins for transportation
+### Current Research
 
-**[Comment Compass](https://github.com/syeda-tamzida/comment-compass): LLM-Based Extraction of Transit Service Requests from Public Comments** · *Graduate Research Assistant, WPI · Fall 2026 – ongoing*
-- [Project page](https://syeda-tamzida.github.io/comment-compass/) · [Live dashboard](https://syeda-tamzida.github.io/comment-compass/dashboard/): 7,196 public comments turned into 10,228 typed, place-linked requests, validated against 98 hand-coded comments
-- Classifying public comments to transit agencies into a **hierarchical taxonomy**
-- **LLM-based information extraction**: pulling the request type and the **place it refers to** out of free-text comments (text classification, NER)
-- Comparing **fine-tuned local models** with **GPT-style API models**, evaluated against manually annotated data
+**[Comment Compass](https://github.com/syeda-tamzida/comment-compass): LLM-Based Extraction of Transit Service Requests from Public Comments**
+*Graduate Research Assistant, WPI · Fall 2026 – present*
 
-**[Distinguishing Semantic Novelty from Domain Shift in Transportation Feedback](https://github.com/syeda-tamzida/reddit-transit-feedback-nlp)** · *CS 554 NLP, WPI · Fall 2026*
-- **Cross-platform learning**: adding Reddit transit discussions to small agency datasets, and separating new kinds of requests from shifts between platforms
-- Fine-tuned **RoBERTa** and **Qwen2.5 + LoRA** on GPT labels: RoBERTa matches GPT's relevance filter (0.82 vs 0.81 F1) at no API cost
-- **Per-platform calibration** cuts false "new need" alarms from up to 36% to 3–10%; fares and safety emerge as genuinely new categories
-- Goal: a domain-specific language model for bus transit agencies that works for comments from any city, not just one
+LLM and geographic-retrieval pipeline that converts 7,202 public comments into 10,228 structured, place-linked service requests, validated against hand-coded data. [Project page](https://syeda-tamzida.github.io/comment-compass/) · [Dashboard](https://syeda-tamzida.github.io/comment-compass/dashboard/)
 
-**[From Dashcam Video to a 3D Digital Twin of a Pittsburgh Street](https://github.com/syeda-tamzida/dashcam-digital-twin)** · *Independent research · Dec 2026 – ongoing*
-- Rebuilt a real Pittsburgh street in 3D from **16 seconds of dashcam video** (one Argoverse 2 drive) on a laptop GPU, adapting **Vid2Sim** (CVPR 2025) from sidewalk to driving video
-- Pipeline: GroundingDINO + HQ-SAM + DEVA masks, monocular depth, **COLMAP + GLOMAP** camera poses with the real lens calibration, depth-supervised **Gaussian Splatting**
-- 319 / 319 frames registered (0.46 px reprojection error); 776K Gaussians trained in 46 min on an 8 GB GPU
-- Goal: an empty, realistic stage for replaying real trajectories and **simulated human drivers and CAVs**, to test how connected and automated vehicles should respond on real streets
+**[KairoSim](https://github.com/syeda-tamzida/dashcam-digital-twin): From Dashcam Video to Calibrated Traffic Risk Simulation**
+*Independent Research · Dec 2026 – present*
 
----
+3D digital twin of a Pittsburgh street reconstructed from dashcam video (Gaussian Splatting), used to simulate alternative traffic scenarios and estimate crash risk for human-driven and automated vehicles.
+
+**[Distinguishing Semantic Novelty from Domain Shift in Transportation Feedback](https://github.com/syeda-tamzida/reddit-transit-feedback-nlp)**
+*CS 554 NLP, WPI · Fall 2026*
+
+Fine-tuned RoBERTa and Qwen2.5 (LoRA) on cross-platform transit feedback; RoBERTa matches GPT's relevance filter (F1 0.82 vs 0.81) at no API cost, and per-platform calibration reduces false novelty alarms from 36% to 3–10%.
 
 
 

@@ -1,7 +1,7 @@
 ## Hi, I'm Tamzi (Syeda Tamzida Akter) 👋
 
 PhD student in Civil Engineering (Transportation) at **Worcester Polytechnic Institute (WPI)**.
-I apply **machine learning, large language models and simulation** to **V2X communication** and **connected and automated vehicles (CAVs)**. My current work combines LLM-based reasoning, digital twins and traffic–network co-simulation (CARLA, SUMO, ns-3) to find when V2X safety applications fail and how CAVs should respond.
+I apply **machine learning, large language models and simulation** to **V2X communication** and **connected and automated vehicles (CAVs)**. My current work combines LLM-based reasoning, digital twins and traffic–network co-simulation to find when V2X safety applications fail and how CAVs should respond.
 
 🌐 [Website](https://syeda-tamzida.github.io/) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=PxQRnjsAAAAJ&hl=en) · ✉️ sakter@wpi.edu
 
